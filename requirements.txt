@@ -1,0 +1,26 @@
+# MiniSO - Operating System Simulator
+# Requirements file for the OS simulator project
+
+# Python standard library modules used:
+# - random (for generating random process attributes)
+# - time (for execution delays and timing)
+# - enum (for ProcessState enumeration)
+# - abc (for abstract base classes)
+# - typing (for type hints)
+# - sys (for system operations)
+# - os (for operating system interface)
+
+# No external dependencies required!
+# This project uses only Python standard library modules.
+
+# Minimum Python version: 3.6+
+# Recommended Python version: 3.8+
+
+# To run the project:
+# python main.py
+
+# To run in demo mode:
+# python main.py demo
+
+# All modules used are part of Python's standard library,
+# so no pip install is required!
